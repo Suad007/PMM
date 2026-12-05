@@ -18,3 +18,4 @@ jeweils eine `.Rproj`-Datei.
 | `Wissensüberprüfungen/2026-10-20/` | Wissensüberprüfung 20.10. – Nachbereitung |
 | `Schuluebungen/2026-11-10_chisq/` | HÜ R-Tooling – CSV einlesen und als Excel ausgeben |
 | `Schuluebungen/2026-11-17_selbststudium_t_test/` | Selbststudium t-Test (KM7-01) inkl. Feedback |
+| `Schuluebungen/2026-12-01_chisq/` | HÜ Chi-Quadrat – R-Projekt bis `tab` + Excel-Auswertung |
