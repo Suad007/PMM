@@ -19,4 +19,4 @@ jeweils eine `.Rproj`-Datei.
 | `Schuluebungen/2026-11-10_chisq/` | HÜ R-Tooling – CSV einlesen und als Excel ausgeben |
 | `Schuluebungen/2026-11-17_selbststudium_t_test/` | Selbststudium t-Test (KM7-01) inkl. Feedback |
 | `Schuluebungen/2026-12-01_chisq/` | HÜ Chi-Quadrat – R-Projekt bis `tab` + Excel-Auswertung |
-| `Schuluebungen/2026-12-01_km7_02/` | Lektion KM7-02 – Chi-Quadrat-Beispiele 1–3 (R + CSV) |
+| `Schuluebungen/2026-12-01_km7_02/` | Lektion KM7-02 – Chi-Quadrat-Beispiele 1–3 + [Zusatzprojekt Femizide](Schuluebungen/2026-12-01_km7_02/femizide/LOESUNG.md) (R + CSV) |

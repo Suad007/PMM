@@ -4,7 +4,9 @@
 [KM7-02](https://github.com/GRG-PMM/4ahwit-x/tree/main/unterricht/KM7-02-chi-quadrat-test)
 
 Die drei abzugebenden Beispiele aus `aufgabe.md` sind hier vollständig gelöst.
-Das optionale Zusatzprojekt „Femizide“ ist **nicht** Teil dieser Abgabe.
+Das optionale Zusatzprojekt „Femizide“ ist zusätzlich im Unterordner
+[`femizide/`](femizide/) gelöst; die Antworten zu 4a–4h stehen in
+[`femizide/LOESUNG.md`](femizide/LOESUNG.md).
 
 ## Projekt
 
@@ -238,6 +240,30 @@ vorn, nicht C. Für ein Lieferantenurteil bräuchte man Richtung und
 Effektstärke (standardisierte Residuen, Cramér's V), Vertrauensintervalle,
 eine saubere Stichprobe und Kosten-/Qualitätskriterien — der Chi-Test allein
 reicht nicht.
+
+---
+
+## Zusatzprojekt — Femizide in Österreich (4a–4h)
+
+Das optionale Projekt liegt vollständig in [`femizide/`](femizide/) und
+stammt aus dem Lehrer-Repo. Das Runbook läuft mit `Rscript runbook.R`
+(Exit 0) und schreibt nach `femizide/ergebnisse/` (per `.gitignore`
+ausgeschlossen). Die schriftlichen Antworten zu 4a–4h, inklusive des
+wörtlichen BMI-Zitats aus 17838/AB und der Quellen-Einordnung, stehen in
+[`femizide/LOESUNG.md`](femizide/LOESUNG.md).
+
+Kurzfassung der Ergebnisse:
+
+| Frage | Ergebnis |
+|---|---|
+| 4a | PKS 793 Zeilen, AÖF 200 Zeilen; Tafel 1: 406 Tatverdächtige, Tafel 2: 187 Morde, Tafel 3: 87 Fälle |
+| 4b | Ohne `trim_ws = FALSE`: 0 Zeilen mit Einrückung, Summenprobe hält trotzdem (50/50) |
+| 4c | E(Drittstaat/vollendet) = 94·158/406 = 36,58; X² = 13,678, df = 2, p = 0,0011 |
+| 4d | E < 5: Tafel 1 0 %, Tafel 2 68,9 %, Tafel 3 44,4 %; Tafel 2/3 mit simuliertem p bzw. Fisher |
+| 4e | X² = 199,12, df = 2, p < 2,2e-16; sagt nichts über Ursachen/Anzeigeverhalten |
+| 4f | Cramér's V: 0,184 / 0,206 / 0,174 — alle schwach |
+| 4g | PKS 42, AÖF 26, BMI: „Femizid“ ist dem StGB fremd — drei verschiedene Messungen |
+| 4h | Originalzitat aus 17838/AB; 4981/AB antwortet mit Jahresreihe; AÖF zählt Medienberichte |
 
 ---
 
