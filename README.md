@@ -14,6 +14,7 @@ jeweils eine `.Rproj`-Datei.
 |---|---|
 | `HÜ/2026-10-06_hue1_datenvisualisierung/` | Hausaufgabe SA-01 – Daten visualisieren (Quarto) |
 | `HÜ/2026-10-13_hue2_ggplots/` | Schulübung ggplots – `demo.R` + `demo.qmd` |
+| `HÜ/2026-12-15_praxistest/` | Praxistest KM7-02 (2026-12-09 Schulübung als HÜ) – Bäckerei Chi-Quadrat + Studierende |
 | `Schuluebungen/2026-10-06_was_kann_r/` | Schulübung 1 – "Was kann R?" (Quarto) |
 | `Wissensüberprüfungen/2026-10-20/` | Wissensüberprüfung 20.10. – Nachbereitung |
 | `Schuluebungen/2026-11-10_chisq/` | HÜ R-Tooling – CSV einlesen und als Excel ausgeben |
